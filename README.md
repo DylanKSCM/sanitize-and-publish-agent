@@ -67,10 +67,7 @@ See [`examples/review-package-example.md`](examples/review-package-example.md) f
 
 ## Results
 
-Used to publish a multi-repo portfolio of production retail-operations automations. Across the first projects:
-- every staged copy and every pushed history scanned clean,
-- every demo ran from a fresh clone,
-- the owner reviewed each replacement table before any push.
+Used to publish a portfolio of retail-operations projects. The leak scan caught a file path in a screenshot before the first push. Each repo's full history was scanned from a fresh clone before it went public.
 
 ## Repository layout
 
