@@ -2,9 +2,6 @@
 
 **A Claude Code subagent that turns internal company projects into clean, demo-ready public GitHub repos. It scrubs every trace of company, partner and personal data, swaps in synthetic sample data, and won't push or go public without the owner's explicit yes.**
 
-<!-- TODO(author): time-saved line from Dylan -->
-
-
 ---
 
 ## The problem
